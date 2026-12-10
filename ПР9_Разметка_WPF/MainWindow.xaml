@@ -1,0 +1,27 @@
+﻿<Window x:Class="PR9.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа №9. Разметка WPF" Width="460" SizeToContent="Height" WindowStartupLocation="CenterScreen">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="10">
+            <TextBlock Text="Практическая работа №9. Разметка WPF" FontSize="16" FontWeight="Bold" Margin="3,0,3,8"/>
+        <Button Content="Пример 1. Grid" Tag="Example1" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 2. Grid, ширина столбцов" Tag="Example2" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 3. UniformGrid" Tag="Example3" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 4. GridSplitter" Tag="Example4a" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 4. Два сплиттера" Tag="Example4b" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 5. StackPanel (вертикальный)" Tag="Example5a" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 5. StackPanel (горизонтальный, справа налево)" Tag="Example5b" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 6. DockPanel" Tag="Example6a" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 6. DockPanel, несколько кнопок у одной стороны" Tag="Example6b" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 7. WrapPanel (горизонтальный)" Tag="Example7a" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 7. WrapPanel (вертикальный)" Tag="Example7b" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 7. WrapPanel, ItemWidth и ItemHeight" Tag="Example7c" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 8. Canvas" Tag="Example8" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 9. HorizontalAlignment" Tag="Example9a" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 9. VerticalAlignment" Tag="Example9b" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Пример 9. Margin" Tag="Example9c" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Задание. Кнопки на 2/3 ширины окна" Tag="Task" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

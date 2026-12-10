@@ -1,0 +1,15 @@
+﻿<Window x:Class="PR9.Example3"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PR9"
+        xmlns:col="clr-namespace:System.Collections;assembly=System.Collections.NonGeneric"
+        Title="Пример 3. UniformGrid" Width="420" Height="200" WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <UniformGrid Rows="2" Columns="2">
+            <Button Content="Left Top"/>
+            <Button Content="Right Top"/>
+            <Button Content="Left Bottom"/>
+            <Button Content="Right Bottom"/>
+        </UniformGrid>
+    </Grid>
+</Window>

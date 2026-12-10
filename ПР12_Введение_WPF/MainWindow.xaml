@@ -1,0 +1,14 @@
+﻿<Window x:Class="PR12.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Практическая работа №12. Введение в WPF" Width="420" SizeToContent="Height" WindowStartupLocation="CenterScreen">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel Margin="10">
+            <TextBlock Text="Практическая работа №12. Введение в WPF" FontSize="16" FontWeight="Bold" Margin="3,0,3,8"/>
+        <Button Content="Задание 1. Привет" Tag="Task1" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Задание 2. Два квадрата" Tag="Task2" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Установка события в разметке. События мыши" Tag="Task3" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        <Button Content="Магический 8 шар" Tag="Task4" Click="Open_Click" Margin="3" Padding="6,3" HorizontalContentAlignment="Left"/>
+        </StackPanel>
+    </ScrollViewer>
+</Window>

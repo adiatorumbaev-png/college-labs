@@ -1,0 +1,15 @@
+﻿<Window x:Class="PR12.Task1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PR12"
+        xmlns:col="clr-namespace:System.Collections;assembly=System.Collections.NonGeneric"
+        Title="Задание 1. Привет" Width="525" Height="350" WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <TextBlock Height="24" Margin="0,70,0,0" HorizontalAlignment="Center" VerticalAlignment="Top"
+                   Foreground="Red" Text="Введите свое имя"/>
+        <TextBox Name="textBoxName" Width="100" Height="24" Margin="0,100,0,0" HorizontalAlignment="Center"
+                 VerticalAlignment="Top" Text="" AcceptsTab="True"></TextBox>
+        <Button Width="100" Height="24" Content="Ок" Margin="0,140,0,0" HorizontalAlignment="Center"
+                VerticalAlignment="Top" Click="Button_Click"></Button>
+    </Grid>
+</Window>

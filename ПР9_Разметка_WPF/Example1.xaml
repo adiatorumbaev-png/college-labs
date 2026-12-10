@@ -1,0 +1,22 @@
+﻿<Window x:Class="PR9.Example1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PR9"
+        xmlns:col="clr-namespace:System.Collections;assembly=System.Collections.NonGeneric"
+        Title="Пример 1. Grid" Width="520" Height="300" WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+            <RowDefinition></RowDefinition>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+            <ColumnDefinition></ColumnDefinition>
+        </Grid.ColumnDefinitions>
+        <Button Grid.Column="0" Grid.Row="0" Content="Строка 0 Столбец 0"/>
+        <Button Grid.Column="0" Grid.Row="1" Content="Объединение трех столбцов" Grid.ColumnSpan="3"/>
+        <Button Grid.Column="2" Grid.Row="2" Content="Строка 2 Столбец 2"/>
+    </Grid>
+</Window>

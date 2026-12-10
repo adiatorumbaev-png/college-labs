@@ -1,0 +1,13 @@
+﻿<Window x:Class="PR9.Example9c"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:PR9"
+        xmlns:col="clr-namespace:System.Collections;assembly=System.Collections.NonGeneric"
+        Title="Пример 9. Margin" Width="300" Height="200" WindowStartupLocation="CenterScreen" >
+    <Grid>
+        <Button Content="15 10 0 0" Width="60" Height="30" Margin="15 10 0 0"
+                HorizontalAlignment="Left" VerticalAlignment="Top"/>
+        <Button Content="0 0 20 10" Width="60" Height="30" Margin ="0 0 20 10"
+                HorizontalAlignment="Right" VerticalAlignment="Bottom"/>
+    </Grid>
+</Window>
